@@ -1,30 +1,79 @@
 'use strict';
-function themeLabel(){
-  const label=document.documentElement.dataset.theme==='dark'?'Switch to light theme':'Switch to dark theme';
-  el('theme').setAttribute('aria-label',label);el('theme').title=label;
+
+const pageTitles = {
+    home: 'Embedded C & Electronics',
+    challenges: 'Challenges',
+    tracks: 'Tracks',
+    account: 'Account',
+};
+
+function initializeThemeButton() {
+    const button = byId('theme');
+    const root = document.documentElement;
+    function updateLabel() {
+        const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        button.title = 'Switch to ' + nextTheme + ' theme';
+        button.setAttribute('aria-label', button.title);
+    }
+    button.addEventListener('click', () => {
+        root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        try {
+            localStorage.setItem('englume.theme', root.dataset.theme);
+        } catch {
+            // The current theme still works when storage is disabled.
+        }
+        updateLabel();
+    });
+    updateLabel();
 }
-el('theme').onclick=()=>{
-  const r=document.documentElement;
-  r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';
-  try{localStorage.setItem('englume.theme',r.dataset.theme)}catch{}
-  themeLabel()
+
+function showPage(page) {
+    for (const name of Object.keys(pageTitles)) {
+        byId(name).hidden = name !== page;
+    }
+    for (const link of document.querySelectorAll('[data-nav]')) {
+        if (link.dataset.nav === page) {
+            link.setAttribute('aria-current', 'page');
+        } else {
+            link.removeAttribute('aria-current');
+        }
+    }
+    byId('foot').hidden = page === 'account';
+    document.title = 'Englume · ' + pageTitles[page];
 }
-function draw(){
- let [route,slug]=location.hash.slice(1).split('/');
- if(!Object.prototype.hasOwnProperty.call(pages,route))route='home';
- for(const key of Object.keys(pages))el(key).hidden=key!==route;
- document.querySelectorAll('[data-nav]').forEach(a=>{
-  if(a.dataset.nav===route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
- });
- el('foot').hidden=route==='account';
- const cards=document.querySelectorAll('.course-card');
- let chosen=null;
- cards.forEach(card=>{const active=route==='tracks'&&card.id==='course-'+slug;card.classList.toggle('selected',active);if(active)chosen=card});
- if(route==='challenges')paintTasks();
- document.title='Englume · '+pages[route];
- setMotion();window.scrollTo(0,0);
- if(chosen&&window.matchMedia("(max-width:680px)").matches)chosen.scrollIntoView({block:"center"});
+
+function selectCourse(slug) {
+    for (const card of document.querySelectorAll('.course-card')) {
+        const selected = Boolean(slug) && card.id === 'course-' + slug;
+        card.classList.toggle('selected', selected);
+        if (selected && window.matchMedia('(max-width:680px)').matches) {
+            card.scrollIntoView({ block: 'center' });
+        }
+    }
 }
-window.addEventListener('hashchange',draw);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();draw()}});
-themeLabel();draw();
+
+function initializeNavigation(syncAnimations) {
+    function renderRoute() {
+        const [route, slug] = location.hash.slice(1).split('/');
+        const page = Object.prototype.hasOwnProperty.call(pageTitles, route) ? route : 'home';
+        showPage(page);
+        syncAnimations();
+        window.scrollTo(0, 0);
+        selectCourse(page === 'tracks' ? slug : null);
+    }
+
+    window.addEventListener('hashchange', renderRoute);
+    // Clicking the current link does not trigger hashchange.
+    document.addEventListener('click', (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        if (link && link.hash === location.hash) {
+            event.preventDefault();
+            renderRoute();
+        }
+    });
+    renderRoute();
+}
+
+initializeThemeButton();
+initializeLibrary();
+initializeNavigation(initializeAnimations());
