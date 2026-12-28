@@ -1,3 +1,4 @@
+import { starterSketch } from '../circuit/sketch';
 import { useLayoutEffect, useRef } from 'react';
 import { editor } from 'monaco-editor/editor';
 import EditorWorker from 'monaco-editor/editor/editor.worker.js?worker';
@@ -32,7 +33,7 @@ editor.defineTheme('englume-dark', {
     },
 });
 
-const starterCode = `#include <stdio.h>
+const helloWorld = `#include <stdio.h>
 
 int main(void) {
     printf("Hello, world!\\n");
@@ -43,16 +44,18 @@ int main(void) {
 // Retain drafts across panel swaps even if the browser blocks session storage.
 const unsavedDrafts = new Map();
 
-function readDraft(key) {
+function readDraft(key, starterCode) {
     if (unsavedDrafts.has(key)) return unsavedDrafts.get(key);
     try {
-        return sessionStorage.getItem(key) ?? starterCode;
+        const draft = sessionStorage.getItem(key);
+        return draft === null || draft === helloWorld ? starterCode : draft;
     } catch {
         return starterCode;
     }
 }
 
 export default function CodeEditor({ challengeId, dark, compiler }) {
+    const starterCode = challengeId === 3 ? starterSketch : helloWorld;
     const container = useRef(null);
     const editorRef = useRef(null);
     const busy = compiler.result?.busy;
@@ -60,8 +63,8 @@ export default function CodeEditor({ challengeId, dark, compiler }) {
     useLayoutEffect(() => {
         const key = 'englume.code.' + challengeId;
         const instance = editor.create(container.current, {
-            value: readDraft(key),
-            language: 'c',
+            value: readDraft(key, starterCode),
+            language: challengeId === 3 ? 'cpp' : 'c',
             ariaLabel: 'C code editor',
             automaticLayout: true,
             minimap: { enabled: false },
@@ -77,7 +80,8 @@ export default function CodeEditor({ challengeId, dark, compiler }) {
         });
 
         editorRef.current = instance;
-        const stopDiagnostics = watchDiagnostics(instance.getModel(), starterCode);
+        compiler.code.current = instance;
+        const listener = instance.onDidChangeModelContent(compiler.onEdit);
 
         function saveDraft() {
             const text = instance.getValue();
@@ -92,7 +96,8 @@ export default function CodeEditor({ challengeId, dark, compiler }) {
         window.addEventListener('pagehide', saveDraft);
         return () => {
             window.removeEventListener('pagehide', saveDraft);
-            stopDiagnostics();
+            listener.dispose();
+            compiler.code.current = null;
             saveDraft();
             editorRef.current = null;
             instance.dispose();
@@ -103,16 +108,24 @@ export default function CodeEditor({ challengeId, dark, compiler }) {
         editor.setTheme(dark ? 'englume-dark' : 'vs');
     }, [dark, challengeId]);
 
-    function start(action) {
-        compiler.start(editorRef.current.getValue(), action);
-    }
+    useLayoutEffect(
+        () =>
+            watchDiagnostics(
+                editorRef.current.getModel(),
+                starterCode,
+                compiler.type ?? (challengeId === 3 ? 'arduino' : undefined),
+            ),
+        [challengeId, compiler.type, starterCode],
+    );
 
     function resetCode() {
         const instance = editorRef.current;
         const model = instance.getModel();
         if (model.getValue() !== starterCode) {
             instance.pushUndoStop();
-            instance.executeEdits('reset', [{ range: model.getFullModelRange(), text: starterCode }]);
+            instance.executeEdits('reset', [
+                { range: model.getFullModelRange(), text: starterCode },
+            ]);
             instance.pushUndoStop();
         }
         instance.setPosition({ lineNumber: 1, column: 1 });
@@ -135,7 +148,7 @@ export default function CodeEditor({ challengeId, dark, compiler }) {
             </button>
             <div className="code-editor" ref={container} />
             <div className="code-actions">
-                <button type="button" onClick={busy ? compiler.stop : () => start('run')}>
+                <button type="button" onClick={busy ? compiler.stop : () => compiler.start('run')}>
                     <svg className="line" viewBox="0 0 24 24" aria-hidden="true">
                         <path d={busy ? 'M5 5h14v14H5z' : 'M6 4l13 8-13 8z'} />
                     </svg>
@@ -145,7 +158,7 @@ export default function CodeEditor({ challengeId, dark, compiler }) {
                     type="button"
                     className="submit-code"
                     disabled={busy}
-                    onClick={() => start('submit')}
+                    onClick={() => compiler.start('submit')}
                     title="Check compilation. Grading is not available yet."
                 >
                     <svg className="line" viewBox="0 0 24 24" aria-hidden="true">

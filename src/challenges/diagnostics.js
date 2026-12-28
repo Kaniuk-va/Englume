@@ -26,7 +26,7 @@ function parseDiagnostics(model, output) {
     return markers;
 }
 
-export function watchDiagnostics(model, starterCode) {
+export function watchDiagnostics(model, starterCode, type) {
     let worker;
     let timer;
     let checking = false;
@@ -55,7 +55,7 @@ export function watchDiagnostics(model, starterCode) {
             worker = null;
             checking = false;
         };
-        worker.postMessage({ action: 'check', source: model.getValue() });
+        worker.postMessage({ action: 'check', type, source: model.getValue() });
     }
 
     function schedule() {

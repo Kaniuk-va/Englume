@@ -1,6 +1,10 @@
+import { Measurements } from '../circuit/SimulationPanel';
+import { parts } from '../circuit/catalog';
 import { lazy, Suspense, useState, useSyncExternalStore } from 'react';
 import Splitter from './Splitter';
 import useCompiler from './useCompiler';
+import CircuitEditor from '../circuit/CircuitEditor';
+import useCircuit from '../circuit/useCircuit';
 import './workspace.css';
 
 const CodeEditor = lazy(() => import('./CodeEditor'));
@@ -31,8 +35,13 @@ function panelUnderPointer(event) {
 export default function Workspace({ challenge, dark }) {
     const [order, setOrder] = useState(layouts[challenge.topic]);
     const combined = order.length === 4;
-    const compiler = useCompiler();
     const hasCode = order.includes(code);
+    const circuitModel = useCircuit(order.includes(circuit) ? challenge.id : null);
+    const [boardId, setBoardId] = useState(null);
+    const boards = circuitModel.circuit?.components.filter((part) => parts[part.type].rows) ?? [];
+    const target = boards.find((board) => board.id === boardId) ?? boards[0];
+    const compiler = useCompiler(circuitModel.circuit, target, combined);
+
     const [dropTarget, setDropTarget] = useState(null);
     const compact = useSyncExternalStore(subscribeLayout, () => compactLayout.matches);
     const [width, setWidth] = useState(combined ? 33 : 50);
@@ -66,7 +75,10 @@ export default function Workspace({ challenge, dark }) {
             if (!event.currentTarget.hasPointerCapture(event.pointerId)) return;
             setDropTarget(null);
             const target = panelUnderPointer(event);
-            swap(index, order.findIndex((panel) => panel.id === target));
+            swap(
+                index,
+                order.findIndex((panel) => panel.id === target),
+            );
         }
 
         function moveWithKeyboard(event) {
@@ -106,23 +118,39 @@ export default function Workspace({ challenge, dark }) {
                         </svg>
                     </button>
                 </h2>
+                {id === 'circuit' && (
+                    <CircuitEditor
+                        combined={combined}
+                        model={circuitModel}
+                        compiler={compiler}
+                        target={target}
+                        boards={boards}
+                        onTarget={setBoardId}
+                    />
+                )}
                 {id === 'code' && (
                     <Suspense fallback={<p className="editor-loading">Loading editor…</p>}>
                         <CodeEditor challengeId={challenge.id} dark={dark} compiler={compiler} />
                     </Suspense>
                 )}
-                {id === 'tests' && hasCode && (
+                {id === 'tests' && (
                     <div className="program-console">
-                        <details>
-                            <summary>Input</summary>
-                            <textarea
-                                aria-label="Program input"
-                                value={compiler.input}
-                                onChange={(event) => compiler.setInput(event.target.value)}
-                                rows={2}
-                            />
-                        </details>
+                        {hasCode && (
+                            <details>
+                                <summary>Input</summary>
+                                <textarea
+                                    aria-label="Program input"
+                                    value={compiler.input}
+                                    onChange={(event) => compiler.setInput(event.target.value)}
+                                    rows={2}
+                                />
+                            </details>
+                        )}
                         <div role="status">{compiler.result?.status}</div>
+                        <Measurements
+                            circuit={circuitModel.circuit}
+                            frame={compiler.result?.frame}
+                        />
                         {compiler.result?.output && <pre>{compiler.result.output}</pre>}
                     </div>
                 )}
@@ -131,7 +159,11 @@ export default function Workspace({ challenge, dark }) {
     }
 
     return (
-        <main className="workspace" aria-labelledby="workspace-title" style={{ '--primary': primary + '%' }}>
+        <main
+            className="workspace"
+            aria-labelledby="workspace-title"
+            style={{ '--primary': primary + '%' }}
+        >
             {renderPanel(0)}
             <Splitter
                 label="Resize main panel"
@@ -155,11 +187,7 @@ export default function Workspace({ challenge, dark }) {
                 ) : (
                     renderPanel(1)
                 )}
-                <Splitter
-                    label="Resize bottom panel"
-                    value={rightSplit}
-                    onChange={setRightSplit}
-                />
+                <Splitter label="Resize bottom panel" value={rightSplit} onChange={setRightSplit} />
                 {renderPanel(order.length - 1)}
             </div>
         </main>
