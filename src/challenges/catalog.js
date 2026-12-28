@@ -1,6 +1,6 @@
-const difficultyLevels = ['Easy', 'Medium', 'Hard'];
+export const difficultyLevels = ['Easy', 'Medium', 'Hard'];
 // Progress is stored by ID. Keep IDs stable when reordering challenges.
-const challenges = [
+export const challenges = [
     {
         id: 1,
         name: 'Phantom Press',

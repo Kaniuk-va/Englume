@@ -1,0 +1,42 @@
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+    <defs>
+        <linearGradient id="artTint1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.5" stop-color="#94dfff"/>
+            <stop offset="1" stop-color="#6281bd"/>
+        </linearGradient>
+        <pattern id="dt1" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.15" fill="white" opacity=".23"/>
+        </pattern>
+    </defs>
+    <rect x="0" y="0" width="320" height="220" rx="0" fill="url(#dt1)" />
+    <g transform="translate(253 158)" >
+        <circle cx="0" cy="0" r="88" fill="none" stroke="white" opacity=".15" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="115" fill="none" stroke="white" opacity=".15" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="142" fill="none" stroke="white" opacity=".15" stroke-width="1.2"/>
+        <g transform="translate(0 0)" opacity=".83">
+            <g transform="rotate(-27)">
+                <g transform="translate(-12 -38)" >
+                    <path d="M-180 0H138" fill="none" stroke="#e2faff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                    <rect x="-56" y="-18" width="112" height="41" rx="12" fill="#17435c" />
+                    <rect x="-54" y="-23" width="112" height="41" rx="11" fill="url(#artTint1)" />
+                    <rect x="-39" y="-23" width="9" height="41" rx="1" fill="#1b3560" />
+                    <rect x="-17" y="-23" width="9" height="41" rx="1" fill="#ffcd75" />
+                    <rect x="5" y="-23" width="9" height="41" rx="1" fill="#2d4c77" />
+                    <rect x="27" y="-23" width="9" height="41" rx="1" fill="#ffffff" />
+                    <rect x="-49" y="-17" width="103" height="6" rx="2" fill="#ffffff" opacity=".26"/>
+                </g>
+                <g transform="translate(22 24)" >
+                    <path d="M-180 0H138" fill="none" stroke="#e2faff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                    <rect x="-56" y="-18" width="112" height="41" rx="12" fill="#17435c" />
+                    <rect x="-54" y="-23" width="112" height="41" rx="11" fill="url(#artTint1)" />
+                    <rect x="-39" y="-23" width="9" height="41" rx="1" fill="#1b3560" />
+                    <rect x="-17" y="-23" width="9" height="41" rx="1" fill="#ffcd75" />
+                    <rect x="5" y="-23" width="9" height="41" rx="1" fill="#2d4c77" />
+                    <rect x="27" y="-23" width="9" height="41" rx="1" fill="#ffffff" />
+                    <rect x="-49" y="-17" width="103" height="6" rx="2" fill="#ffffff" opacity=".26"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,1253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 426" width="620" height="426" role="img" aria-label="An Englume microcontroller board. A button sends an input signal to the processor, which drives three LEDs in sequence.">
+    <defs>
+        <linearGradient id="pcb" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#357dff"/>
+            <stop offset="0.3333333333333333" stop-color="#1855ec"/>
+            <stop offset="0.6666666666666666" stop-color="#1139b6"/>
+            <stop offset="1" stop-color="#0b277c"/>
+        </linearGradient>
+        <linearGradient id="edge" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#2557c6"/>
+            <stop offset="0.5" stop-color="#102d7a"/>
+            <stop offset="1" stop-color="#051744"/>
+        </linearGradient>
+        <linearGradient id="solder" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#a6b8d1"/>
+            <stop offset="0.25" stop-color="#ffffff"/>
+            <stop offset="0.5" stop-color="#9dadc9"/>
+            <stop offset="0.75" stop-color="#7484a3"/>
+            <stop offset="1" stop-color="#fafafa"/>
+        </linearGradient>
+        <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#ffe3a2"/>
+            <stop offset="0.3333333333333333" stop-color="#f7c56b"/>
+            <stop offset="0.6666666666666666" stop-color="#c07924"/>
+            <stop offset="1" stop-color="#ffeac2"/>
+        </linearGradient>
+        <linearGradient id="steel" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#94a7c9"/>
+            <stop offset="0.25" stop-color="#d1ddec"/>
+            <stop offset="0.5" stop-color="#ffffff"/>
+            <stop offset="0.75" stop-color="#c5d3e9"/>
+            <stop offset="1" stop-color="#798bae"/>
+        </linearGradient>
+        <linearGradient id="dark" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#26364f"/>
+            <stop offset="0.5" stop-color="#121c31"/>
+            <stop offset="1" stop-color="#030e20"/>
+        </linearGradient>
+        <linearGradient id="bevel" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#778599"/>
+            <stop offset="0.5" stop-color="#18273f"/>
+            <stop offset="1" stop-color="#070f22"/>
+        </linearGradient>
+        <linearGradient id="core" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#354462"/>
+            <stop offset="0.5" stop-color="#19233a"/>
+            <stop offset="1" stop-color="#101727"/>
+        </linearGradient>
+        <linearGradient id="socket" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#1d2c4b"/>
+            <stop offset="0.5" stop-color="#07112d"/>
+            <stop offset="1" stop-color="#23345a"/>
+        </linearGradient>
+        <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+            <feGaussianBlur stdDeviation="16"/>
+        </filter>
+        <filter id="glow" x="-200%" width="500%" y="-200%" height="500%">
+            <feGaussianBlur stdDeviation="4"/>
+        </filter>
+        <pattern id="dotgrid" width="18" height="18" patternUnits="userSpaceOnUse">
+            <circle cx="3" cy="3" r="1" fill="#7c9ce9" opacity=".6"/>
+        </pattern>
+        <radialGradient id="maskg">
+            <stop offset=".7" stop-color="white"/>
+            <stop offset="1" stop-color="black"/>
+        </radialGradient>
+        <mask id="maskdots">
+            <rect width="620" height="426" fill="url(#maskg)"/>
+        </mask>
+        <filter id="sparkle" x="-60%" y="-100%" width="220%" height="300%">
+            <feGaussianBlur stdDeviation="2.5"/>
+        </filter>
+        <linearGradient id="chipMetal" x2="1" y2="1">
+            <stop offset="0" stop-color="#364b6e"/>
+            <stop offset="0.33" stop-color="#20304c"/>
+            <stop offset="0.67" stop-color="#141f35"/>
+            <stop offset="1" stop-color="#08152c"/>
+        </linearGradient>
+        <linearGradient id="swCap" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffcf8c"/>
+            <stop offset="0.5" stop-color="#ff9563"/>
+            <stop offset="1" stop-color="#fc572a"/>
+        </linearGradient>
+    </defs>
+    <rect x="0" y="0" width="620" height="426" rx="0" fill="url(#dotgrid)" mask="url(#maskdots)"/>
+    <g opacity=".52" stroke="#89a6df" fill="none" stroke-width="1.2">
+        <path d="M14 207L425 55 607 252 194 406Z" stroke-dasharray="4 7"/>
+        <path d="M41 102h14m-7-7v14m496 213h14m-7-7v14M539 64h14m-7-7v14"/>
+    </g>
+    <g transform="matrix(.92 -.34 .56 .61 58 206)">
+        <rect x="14" y="46" width="364" height="253" rx="20" fill="#12368a" filter="url(#blur)" opacity=".29"/>
+        <rect x="4" y="30" width="371" height="248" rx="18" fill="#132c79" filter="url(#blur)" opacity=".21"/>
+        <g transform="translate(-6.705 11.016)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(-5.96 9.792)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(-5.215 8.568)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(-4.47 7.343999999999999)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(-3.725 6.12)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="#436ed5"/>
+        </g>
+        <g transform="translate(-2.98 4.896)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(-2.235 3.6719999999999997)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(-1.49 2.448)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(-0.745 1.224)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#edge)"/>
+        </g>
+        <g transform="translate(0 0)">
+            <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="url(#pcb)"/>
+        </g>
+        <path d="M20 0H360Q380 0 380 20V240Q380 260 360 260H20Q0 260 0 240V20Q0 0 20 0Z" fill="none" stroke="#588dff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="5" y="5" width="370" height="250" rx="15" fill="none" stroke="#92aeff" opacity=".5"/>
+        <g opacity=".4">
+            <path d="M148 90v-27 l-12 -12V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M148 171v17 l22 22V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 88H108l-14 -14H29" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 88h23l12 -12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M160 90v-29 l-14 -14V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M160 171v20 l20 20V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 100H106l-14 -14H29" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 100h25l12 -12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M172 90v-31 l-16 -16V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M172 171v23 l18 18V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 112H104l-14 -14H29" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 112h27l12 -12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M184 90v-33 l-18 -18V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M184 171v26 l16 16V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 124H102l-14 -14H29" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 124h29l12 -12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M196 90v-35 l-20 -20V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M196 171v29 l14 14V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 136H100l-14 14H37" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 136h31l12 12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M208 90v-37 l-22 -22V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M208 171v32 l12 12V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 148H98l-14 14H37" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 148h33l12 12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M220 90v-39 l-24 -24V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M220 171v35 l10 10V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 160H96l-14 14H37" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 160h35l12 12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M232 90v-41 l-26 -26V21" fill="none" stroke="#8fd3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M232 171v38 l8 8V238" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M136 172H94l-14 14H37" fill="none" stroke="#81bfff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M246 172h37l12 12H348" fill="none" stroke="#7dbaff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M35 19l30 30v18l14 14h70M324 238l-35 -35H203" fill="none" stroke="#75b6ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M51 19l27 27v18l14 14h70M332 238l-31 -31H203" fill="none" stroke="#75b6ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M67 19l24 24v18l14 14h70M340 238l-27 -27H203" fill="none" stroke="#75b6ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M83 19l21 21v18l14 14h70M348 238l-23 -23H203" fill="none" stroke="#75b6ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M99 19l18 18v18l14 14h70M356 238l-19 -19H203" fill="none" stroke="#75b6ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <circle cx="20" cy="20" r="11.6" fill="#092a84" />
+        <circle cx="20" cy="20" r="10" fill="url(#gold)" />
+        <circle cx="20" cy="20" r="6.8" fill="#061548" />
+        <circle cx="20" cy="21.45" r="5.25" fill="#819ad0" />
+        <circle cx="360" cy="20" r="11.6" fill="#092a84" />
+        <circle cx="360" cy="20" r="10" fill="url(#gold)" />
+        <circle cx="360" cy="20" r="6.8" fill="#061548" />
+        <circle cx="360" cy="21.45" r="5.25" fill="#819ad0" />
+        <circle cx="20" cy="240" r="11.6" fill="#092a84" />
+        <circle cx="20" cy="240" r="10" fill="url(#gold)" />
+        <circle cx="20" cy="240" r="6.8" fill="#061548" />
+        <circle cx="20" cy="241.45" r="5.25" fill="#819ad0" />
+        <circle cx="360" cy="240" r="11.6" fill="#092a84" />
+        <circle cx="360" cy="240" r="10" fill="url(#gold)" />
+        <circle cx="360" cy="240" r="6.8" fill="#061548" />
+        <circle cx="360" cy="241.45" r="5.25" fill="#819ad0" />
+        <rect x="38" y="8" width="304" height="18" rx="4" fill="none" stroke="#b1caff" opacity=".8"/>
+        <circle cx="46.25" cy="17" r="5" fill="#092470" />
+        <circle cx="46.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="46.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="46.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="58.75" cy="17" r="5" fill="#092470" />
+        <circle cx="58.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="58.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="58.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="71.25" cy="17" r="5" fill="#092470" />
+        <circle cx="71.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="71.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="71.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="83.75" cy="17" r="5" fill="#092470" />
+        <circle cx="83.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="83.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="83.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="96.25" cy="17" r="5" fill="#092470" />
+        <circle cx="96.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="96.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="96.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="108.75" cy="17" r="5" fill="#092470" />
+        <circle cx="108.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="108.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="108.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="121.25" cy="17" r="5" fill="#092470" />
+        <circle cx="121.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="121.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="121.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="133.75" cy="17" r="5" fill="#092470" />
+        <circle cx="133.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="133.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="133.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="146.25" cy="17" r="5" fill="#092470" />
+        <circle cx="146.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="146.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="146.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="158.75" cy="17" r="5" fill="#092470" />
+        <circle cx="158.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="158.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="158.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="171.25" cy="17" r="5" fill="#092470" />
+        <circle cx="171.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="171.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="171.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="183.75" cy="17" r="5" fill="#092470" />
+        <circle cx="183.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="183.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="183.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="196.25" cy="17" r="5" fill="#092470" />
+        <circle cx="196.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="196.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="196.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="208.75" cy="17" r="5" fill="#092470" />
+        <circle cx="208.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="208.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="208.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="221.25" cy="17" r="5" fill="#092470" />
+        <circle cx="221.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="221.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="221.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="233.75" cy="17" r="5" fill="#092470" />
+        <circle cx="233.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="233.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="233.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="246.25" cy="17" r="5" fill="#092470" />
+        <circle cx="246.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="246.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="246.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="258.75" cy="17" r="5" fill="#092470" />
+        <circle cx="258.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="258.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="258.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="271.25" cy="17" r="5" fill="#092470" />
+        <circle cx="271.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="271.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="271.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="283.75" cy="17" r="5" fill="#092470" />
+        <circle cx="283.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="283.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="283.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="296.25" cy="17" r="5" fill="#092470" />
+        <circle cx="296.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="296.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="296.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="308.75" cy="17" r="5" fill="#092470" />
+        <circle cx="308.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="308.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="308.75" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="321.25" cy="17" r="5" fill="#092470" />
+        <circle cx="321.25" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="321.25" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="321.25" cy="17.5" r="1.8" fill="#324d85" />
+        <circle cx="333.75" cy="17" r="5" fill="#092470" />
+        <circle cx="333.75" cy="17" r="4.5" fill="url(#gold)" />
+        <circle cx="333.75" cy="17" r="2.75" fill="#021b63" />
+        <circle cx="333.75" cy="17.5" r="1.8" fill="#324d85" />
+        <rect x="38" y="234" width="304" height="18" rx="4" fill="none" stroke="#b1caff" opacity=".8"/>
+        <circle cx="46.25" cy="243" r="5" fill="#092470" />
+        <circle cx="46.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="46.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="46.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="58.75" cy="243" r="5" fill="#092470" />
+        <circle cx="58.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="58.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="58.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="71.25" cy="243" r="5" fill="#092470" />
+        <circle cx="71.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="71.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="71.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="83.75" cy="243" r="5" fill="#092470" />
+        <circle cx="83.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="83.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="83.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="96.25" cy="243" r="5" fill="#092470" />
+        <circle cx="96.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="96.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="96.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="108.75" cy="243" r="5" fill="#092470" />
+        <circle cx="108.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="108.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="108.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="121.25" cy="243" r="5" fill="#092470" />
+        <circle cx="121.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="121.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="121.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="133.75" cy="243" r="5" fill="#092470" />
+        <circle cx="133.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="133.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="133.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="146.25" cy="243" r="5" fill="#092470" />
+        <circle cx="146.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="146.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="146.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="158.75" cy="243" r="5" fill="#092470" />
+        <circle cx="158.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="158.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="158.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="171.25" cy="243" r="5" fill="#092470" />
+        <circle cx="171.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="171.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="171.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="183.75" cy="243" r="5" fill="#092470" />
+        <circle cx="183.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="183.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="183.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="196.25" cy="243" r="5" fill="#092470" />
+        <circle cx="196.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="196.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="196.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="208.75" cy="243" r="5" fill="#092470" />
+        <circle cx="208.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="208.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="208.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="221.25" cy="243" r="5" fill="#092470" />
+        <circle cx="221.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="221.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="221.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="233.75" cy="243" r="5" fill="#092470" />
+        <circle cx="233.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="233.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="233.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="246.25" cy="243" r="5" fill="#092470" />
+        <circle cx="246.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="246.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="246.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="258.75" cy="243" r="5" fill="#092470" />
+        <circle cx="258.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="258.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="258.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="271.25" cy="243" r="5" fill="#092470" />
+        <circle cx="271.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="271.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="271.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="283.75" cy="243" r="5" fill="#092470" />
+        <circle cx="283.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="283.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="283.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="296.25" cy="243" r="5" fill="#092470" />
+        <circle cx="296.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="296.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="296.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="308.75" cy="243" r="5" fill="#092470" />
+        <circle cx="308.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="308.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="308.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="321.25" cy="243" r="5" fill="#092470" />
+        <circle cx="321.25" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="321.25" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="321.25" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="333.75" cy="243" r="5" fill="#092470" />
+        <circle cx="333.75" cy="243" r="4.5" fill="url(#gold)" />
+        <circle cx="333.75" cy="243" r="2.75" fill="#021b63" />
+        <circle cx="333.75" cy="243.5" r="1.8" fill="#324d85" />
+        <circle cx="31" cy="72" r="3.1" fill="#9bc8ff" />
+        <circle cx="31" cy="72" r="1.9" fill="#032577" />
+        <circle cx="32" cy="88" r="3.1" fill="#9bc8ff" />
+        <circle cx="32" cy="88" r="1.9" fill="#032577" />
+        <circle cx="53" cy="153" r="3.1" fill="#9bc8ff" />
+        <circle cx="53" cy="153" r="1.9" fill="#032577" />
+        <circle cx="110" cy="56" r="3.1" fill="#9bc8ff" />
+        <circle cx="110" cy="56" r="1.9" fill="#032577" />
+        <circle cx="139" cy="51" r="3.1" fill="#9bc8ff" />
+        <circle cx="139" cy="51" r="1.9" fill="#032577" />
+        <circle cx="275" cy="58" r="3.1" fill="#9bc8ff" />
+        <circle cx="275" cy="58" r="1.9" fill="#032577" />
+        <circle cx="274" cy="187" r="3.1" fill="#9bc8ff" />
+        <circle cx="274" cy="187" r="1.9" fill="#032577" />
+        <circle cx="259" cy="208" r="3.1" fill="#9bc8ff" />
+        <circle cx="259" cy="208" r="1.9" fill="#032577" />
+        <circle cx="330" cy="164" r="3.1" fill="#9bc8ff" />
+        <circle cx="330" cy="164" r="1.9" fill="#032577" />
+        <circle cx="285" cy="145" r="3.1" fill="#9bc8ff" />
+        <circle cx="285" cy="145" r="1.9" fill="#032577" />
+        <circle cx="104" cy="190" r="3.1" fill="#9bc8ff" />
+        <circle cx="104" cy="190" r="1.9" fill="#032577" />
+        <circle cx="304" cy="125" r="3.1" fill="#9bc8ff" />
+        <circle cx="304" cy="125" r="1.9" fill="#032577" />
+        <circle cx="113" cy="156" r="3.1" fill="#9bc8ff" />
+        <circle cx="113" cy="156" r="1.9" fill="#032577" />
+        <circle cx="82" cy="117" r="3.1" fill="#9bc8ff" />
+        <circle cx="82" cy="117" r="1.9" fill="#032577" />
+        <circle cx="115" cy="129" r="3.1" fill="#9bc8ff" />
+        <circle cx="115" cy="129" r="1.9" fill="#032577" />
+        <circle cx="121" cy="65" r="3.1" fill="#9bc8ff" />
+        <circle cx="121" cy="65" r="1.9" fill="#032577" />
+        <circle cx="57" cy="189" r="3.1" fill="#9bc8ff" />
+        <circle cx="57" cy="189" r="1.9" fill="#032577" />
+        <circle cx="217" cy="38" r="3.1" fill="#9bc8ff" />
+        <circle cx="217" cy="38" r="1.9" fill="#032577" />
+        <circle cx="121" cy="195" r="3.1" fill="#9bc8ff" />
+        <circle cx="121" cy="195" r="1.9" fill="#032577" />
+        <circle cx="67" cy="81" r="3.1" fill="#9bc8ff" />
+        <circle cx="67" cy="81" r="1.9" fill="#032577" />
+        <path d="M234 100H270L289 81H322" fill="none" stroke="#0d3695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M234 100H270L289 81H322" fill="none" stroke="#6aaaf7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M238 123H274L290 107H322" fill="none" stroke="#0d3695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M238 123H274L290 107H322" fill="none" stroke="#6aaaf7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M235 144H282L294 132H322" fill="none" stroke="#0d3695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M235 144H282L294 132H322" fill="none" stroke="#6aaaf7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M22 118H83L100 101H146" fill="none" stroke="#0d3695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M22 118H83L100 101H146" fill="none" stroke="#6aaaf7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M171 165V193L202 224H248L264 240" fill="none" stroke="#0d3695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M171 165V193L202 224H248L264 240" fill="none" stroke="#6aaaf7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M202 86V55L221 36H275L293 18" fill="none" stroke="#0d3695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M202 86V55L221 36H275L293 18" fill="none" stroke="#6aaaf7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M62 194H84L108 170H139" fill="none" stroke="#0d3695" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M62 194H84L108 170H139" fill="none" stroke="#6aaaf7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+        <g id="rail" opacity="0.7">
+            <path d="M22 118H83L100 101H144" stroke="#5bbcff" stroke-width="6.6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M22 118H83L100 101H144" stroke="#5bbcff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M22 118H83L100 101H144" stroke="#ffffff" stroke-width="1.7420000000000002" fill="none" stroke-linecap="round" stroke-linejoin="round" id="railFlow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <g id="inNet" opacity="1">
+            <path d="M62 194H84L108 170H138" stroke="#7affff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M62 194H84L108 170H138" stroke="#7affff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M62 194H84L108 170H138" stroke="#ffffff" stroke-width="2.0100000000000002" fill="none" stroke-linecap="round" stroke-linejoin="round" id="inNetFlow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <path d="M355 95V152M328 81H341L355 95M328 107H355M328 132H355" stroke="#052875" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M355 95V152M328 81H341L355 95M328 107H355M328 132H355" stroke="#659ef1" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <g id="out0" opacity="0.94">
+            <path d="M234 100H270L289 81H322" stroke="#67ffcd" stroke-width="7.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M234 100H270L289 81H322" stroke="#67ffcd" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M234 100H270L289 81H322" stroke="#ffffff" stroke-width="2.144" fill="none" stroke-linecap="round" stroke-linejoin="round" id="out0Flow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <g id="return0" opacity="0.8">
+            <path d="M328 81H341L355 95V152" stroke="#67ffcd" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M328 81H341L355 95V152" stroke="#67ffcd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M328 81H341L355 95V152" stroke="#ffffff" stroke-width="1.34" fill="none" stroke-linecap="round" stroke-linejoin="round" id="return0Flow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <g id="out1" opacity="0.94">
+            <path d="M238 123H274L290 107H322" stroke="#60edff" stroke-width="7.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M238 123H274L290 107H322" stroke="#60edff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M238 123H274L290 107H322" stroke="#ffffff" stroke-width="2.144" fill="none" stroke-linecap="round" stroke-linejoin="round" id="out1Flow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <g id="return1" opacity="0.8">
+            <path d="M328 107H355V152" stroke="#60edff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M328 107H355V152" stroke="#60edff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M328 107H355V152" stroke="#ffffff" stroke-width="1.34" fill="none" stroke-linecap="round" stroke-linejoin="round" id="return1Flow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <g id="out2" opacity="0.94">
+            <path d="M235 144H282L294 132H322" stroke="#ffbc4f" stroke-width="7.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M235 144H282L294 132H322" stroke="#ffbc4f" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M235 144H282L294 132H322" stroke="#ffffff" stroke-width="2.144" fill="none" stroke-linecap="round" stroke-linejoin="round" id="out2Flow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <g id="return2" opacity="0.8">
+            <path d="M328 132H355V152" stroke="#ffbc4f" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".66" filter="url(#sparkle)"/>
+            <path d="M328 132H355V152" stroke="#ffbc4f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M328 132H355V152" stroke="#ffffff" stroke-width="1.34" fill="none" stroke-linecap="round" stroke-linejoin="round" id="return2Flow" pathLength="100" stroke-dasharray="12 27"/>
+        </g>
+        <circle cx="355" cy="152" r="3.4" fill="url(#gold)" />
+        <circle cx="355" cy="152" r="1.8" fill="#001335" />
+        <text x="349" y="164" font-size="6.2" font-family="Consolas, monospace" font-weight="bold" letter-spacing="0.2" fill="#edf6ff" >GND</text>
+        <circle cx="25" cy="128" r="3" fill="#fae2a3" />
+        <circle cx="326" cy="81" r="3" fill="#fae2a3" />
+        <circle cx="326" cy="107" r="3" fill="#fae2a3" />
+        <circle cx="326" cy="132" r="3" fill="#fae2a3" />
+        <circle cx="62" cy="194" r="3" fill="#fae2a3" />
+        <circle cx="274" cy="36" r="3" fill="#fae2a3" />
+        <circle cx="203" cy="224" r="3" fill="#fae2a3" />
+        <g transform="translate(95 91)">
+            <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+            <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+            <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#404967" />
+            <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+        </g>
+        <g transform="translate(128 204)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#202743" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(95 105)">
+            <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+            <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+            <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#d6ab70" />
+            <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+        </g>
+        <g transform="translate(141 204)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#202743" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(95 119)">
+            <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+            <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+            <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#404967" />
+            <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+        </g>
+        <g transform="translate(154 204)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#202743" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(95 133)">
+            <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+            <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+            <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#d6ab70" />
+            <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+        </g>
+        <g transform="translate(167 204)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#202743" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(126 44)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#263758" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(140 44)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#a98663" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(154 44)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#263758" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(168 44)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#a98663" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(182 44)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#263758" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(299 81)">
+            <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+            <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+            <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#202743" />
+            <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+        </g>
+        <g transform="translate(280 168)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#b58e67" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(299 107)">
+            <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+            <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+            <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#202743" />
+            <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+        </g>
+        <g transform="translate(295 168)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#b58e67" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <g transform="translate(299 133)">
+            <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+            <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+            <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#202743" />
+            <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+        </g>
+        <g transform="translate(310 168)">
+            <g transform="rotate(90 0 0)">
+                <rect x="-8" y="-4" width="16" height="10" rx="2" fill="#102262" />
+                <rect x="-8" y="-5" width="16" height="9" rx="1.3" fill="url(#solder)" />
+                <rect x="-5" y="-5" width="10" height="9" rx="1" fill="#b58e67" />
+                <path d="M-4 -4H4" fill="none" stroke="#e9ebf5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+            </g>
+        </g>
+        <text x="40" y="37" font-size="6.8" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >GND   3V3   D0     D1</text>
+        <text x="232" y="37" font-size="6.8" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >SCL   SDA</text>
+        <text x="44" y="232" font-size="7" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >VIN   GND  A0  A1</text>
+        <text x="278" y="232" font-size="6.6" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >D10    D11    D12</text>
+        <text x="178" y="220" font-size="8" fill="#fff" font-family="Consolas, monospace" font-weight="600" letter-spacing="1.1">ENGLUME  E1</text>
+        <text x="105" y="83" font-size="7" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >U1</text>
+        <text x="283" y="61" font-size="7" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >STATUS</text>
+        <text x="68" y="196" font-size="7" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >SW1</text>
+        <rect x="311" y="74" width="23" height="14" rx="2" fill="#0d2970" />
+        <rect x="312" y="73" width="21" height="14" rx="2" fill="url(#steel)" />
+        <rect x="315" y="74" width="15" height="12" rx="1.5" fill="#101832" />
+        <text x="338" y="77" font-size="7" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >D1</text>
+        <rect x="317" y="75" width="11" height="9" rx="1.2" fill="#206c5c" />
+        <g id="lamp0">
+            <circle cx="322" cy="79" r="17" fill="#67ffcd" filter="url(#glow)" opacity=".46"/>
+            <circle cx="322" cy="79" r="13" fill="#73ffe0" opacity=".8" filter="url(#glow)"/>
+            <rect x="317" y="75" width="11" height="9" rx="1.5" fill="#73ffe0" />
+            <rect x="319" y="76" width="7" height="7" rx="1" fill="#fcffff" opacity=".85"/>
+        </g>
+        <rect x="311" y="100" width="23" height="14" rx="2" fill="#0d2970" />
+        <rect x="312" y="99" width="21" height="14" rx="2" fill="url(#steel)" />
+        <rect x="315" y="100" width="15" height="12" rx="1.5" fill="#101832" />
+        <text x="338" y="103" font-size="7" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >D2</text>
+        <rect x="317" y="101" width="11" height="9" rx="1.2" fill="#2d6ea6" />
+        <g id="lamp1">
+            <circle cx="322" cy="105" r="17" fill="#60edff" filter="url(#glow)" opacity=".46"/>
+            <circle cx="322" cy="105" r="13" fill="#8ce6ff" opacity=".8" filter="url(#glow)"/>
+            <rect x="317" y="101" width="11" height="9" rx="1.5" fill="#8ce6ff" />
+            <rect x="319" y="102" width="7" height="7" rx="1" fill="#fcffff" opacity=".85"/>
+        </g>
+        <rect x="311" y="126" width="23" height="14" rx="2" fill="#0d2970" />
+        <rect x="312" y="125" width="21" height="14" rx="2" fill="url(#steel)" />
+        <rect x="315" y="126" width="15" height="12" rx="1.5" fill="#101832" />
+        <text x="338" y="129" font-size="7" fill="#e3eeff" font-family="Consolas, monospace" font-weight="600" >D3</text>
+        <rect x="317" y="127" width="11" height="9" rx="1.2" fill="#c6780f" />
+        <g id="lamp2">
+            <circle cx="322" cy="131" r="17" fill="#ffbc4f" filter="url(#glow)" opacity=".46"/>
+            <circle cx="322" cy="131" r="13" fill="#ffca6c" opacity=".8" filter="url(#glow)"/>
+            <rect x="317" y="127" width="11" height="9" rx="1.5" fill="#ffca6c" />
+            <rect x="319" y="128" width="7" height="7" rx="1" fill="#fcffff" opacity=".85"/>
+        </g>
+        <g transform="translate(62 64)">
+            <rect x="-15" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <rect x="-6" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <rect x="3" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <rect x="12" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <g transform="translate(0 0)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(0.745 -1.224)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(1.49 -2.448)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(2.235 -3.6719999999999997)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(2.98 -4.896)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(3.725 -6.12)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="url(#dark)" />
+            </g>
+            <circle cx="-16" cy="-12" r="2" fill="#758ba7" />
+        </g>
+        <g transform="translate(275 201)">
+            <rect x="-15" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <rect x="-6" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <rect x="3" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <rect x="12" y="-22" width="5" height="45" rx="1" fill="url(#solder)" />
+            <g transform="translate(0 0)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(0.745 -1.224)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(1.49 -2.448)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(2.235 -3.6719999999999997)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(2.98 -4.896)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="#050f21" />
+            </g>
+            <g transform="translate(3.725 -6.12)">
+                <rect x="-22" y="-14" width="44" height="28" rx="3" fill="url(#dark)" />
+            </g>
+            <circle cx="-16" cy="-12" r="2" fill="#758ba7" />
+        </g>
+        <g transform="translate(320 193)">
+            <g transform="translate(0 0)">
+                <rect x="-10" y="-20" width="20" height="40" rx="7" fill="#344a7a" />
+            </g>
+            <g transform="translate(0.745 -1.224)">
+                <rect x="-10" y="-20" width="20" height="40" rx="7" fill="#344a7a" />
+            </g>
+            <g transform="translate(1.49 -2.448)">
+                <rect x="-10" y="-20" width="20" height="40" rx="7" fill="#344a7a" />
+            </g>
+            <g transform="translate(2.235 -3.6719999999999997)">
+                <rect x="-10" y="-20" width="20" height="40" rx="7" fill="#344a7a" />
+            </g>
+            <g transform="translate(2.98 -4.896)">
+                <rect x="-10" y="-20" width="20" height="40" rx="7" fill="#344a7a" />
+            </g>
+            <g transform="translate(3.725 -6.12)">
+                <rect x="-10" y="-20" width="20" height="40" rx="7" fill="url(#steel)" />
+            </g>
+            <rect x="-8" y="-23" width="16" height="35" rx="7" fill="url(#solder)" />
+            <rect x="-7" y="-22" width="14" height="33" rx="6" fill="url(#steel)" />
+        </g>
+        <g transform="translate(49 194)">
+            <rect x="-20" y="-9" width="40" height="24" rx="1" fill="url(#solder)" />
+            <g transform="translate(0 0)">
+                <rect x="-16" y="-16" width="32" height="32" rx="3" fill="#041850" />
+            </g>
+            <g transform="translate(0.745 -1.224)">
+                <rect x="-16" y="-16" width="32" height="32" rx="3" fill="#041850" />
+            </g>
+            <g transform="translate(1.49 -2.448)">
+                <rect x="-16" y="-16" width="32" height="32" rx="3" fill="#041850" />
+            </g>
+            <g transform="translate(2.235 -3.6719999999999997)">
+                <rect x="-16" y="-16" width="32" height="32" rx="3" fill="#041850" />
+            </g>
+            <g transform="translate(2.98 -4.896)">
+                <rect x="-16" y="-16" width="32" height="32" rx="3" fill="url(#steel)" />
+            </g>
+            <circle cx="-11" cy="-15" r="1.9" fill="#35415b" />
+            <circle cx="-11" cy="7" r="1.9" fill="#35415b" />
+            <circle cx="11" cy="-15" r="1.9" fill="#35415b" />
+            <circle cx="11" cy="7" r="1.9" fill="#35415b" />
+            <g transform="translate(3.725 -6.12)">
+                <g transform="translate(0 0)">
+                    <circle cx="0" cy="0" r="10" fill="#202839" />
+                </g>
+                <g transform="translate(0.745 -1.224)">
+                    <circle cx="0" cy="0" r="10" fill="#202839" />
+                </g>
+                <g transform="translate(1.49 -2.448)">
+                    <circle cx="0" cy="0" r="10" fill="#202839" />
+                </g>
+                <g transform="translate(2.235 -3.6719999999999997)">
+                    <circle cx="0" cy="0" r="10" fill="#202839" />
+                </g>
+                <g transform="translate(2.98 -4.896)">
+                    <circle cx="0" cy="0" r="10" fill="#2d3953" />
+                </g>
+            </g>
+            <g id="plastic" transform="translate(6.705 -11.016) scale(0.78) translate(0 13)">
+                <circle cx="0" cy="-10" r="9.4" fill="#b34021" />
+                <circle cx="0" cy="-13" r="9.2" fill="url(#swCap)" />
+                <ellipse cx="-1" cy="-16" rx="5" ry="1.7" fill="#ffe1ad" opacity=".7"/>
+            </g>
+        </g>
+        <rect x="43" y="110" width="15" height="3" rx="1" fill="url(#solder)" />
+        <rect x="43" y="116" width="15" height="3" rx="1" fill="url(#solder)" />
+        <rect x="43" y="122" width="15" height="3" rx="1" fill="url(#solder)" />
+        <rect x="43" y="128" width="15" height="3" rx="1" fill="url(#solder)" />
+        <rect x="43" y="134" width="15" height="3" rx="1" fill="url(#solder)" />
+        <rect x="43" y="140" width="15" height="3" rx="1" fill="url(#solder)" />
+        <rect x="43" y="146" width="15" height="3" rx="1" fill="url(#solder)" />
+        <rect x="-11" y="102" width="62" height="61" rx="5" fill="#001952" opacity=".6"/>
+        <g transform="translate(0 0)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(0.745 -1.224)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(1.49 -2.448)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(2.235 -3.6719999999999997)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(2.98 -4.896)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(3.725 -6.12)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(4.47 -7.343999999999999)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(5.215 -8.568)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(5.96 -9.792)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(6.705 -11.016)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(7.45 -12.24)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(8.195 -13.464)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(8.94 -14.687999999999999)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(9.685 -15.911999999999999)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(10.43 -17.136)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(11.175 -18.36)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(11.92 -19.584)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(12.665 -20.808)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(13.41 -22.032)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(14.155 -23.256)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(14.9 -24.48)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(15.645 -25.704)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#solder)" />
+        </g>
+        <g transform="translate(16.39 -26.928)">
+            <rect x="-14" y="99" width="62" height="62" rx="5" fill="url(#steel)" />
+        </g>
+        <g transform="translate(16.39 -26.928)">
+            <rect x="-5" y="106" width="46" height="48" rx="3" fill="none" stroke="#8195ac" stroke-width=".9"/>
+            <rect x="12" y="111" width="14" height="7" rx="2" fill="#6c7994" />
+            <rect x="12" y="143" width="14" height="7" rx="2" fill="#6c7994" />
+        </g>
+        <g transform="matrix(0 1 -.745 1.224 2.39 73.07)">
+            <rect x="0" y="0" width="59" height="22" rx="10" fill="url(#solder)" />
+            <rect x="2" y="2" width="55" height="18" rx="9" fill="#0b152d" />
+            <rect x="6" y="9" width="47" height="4" rx="2" fill="#78869e" />
+            <rect x="10" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="13.3" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="16.6" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="19.9" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="23.2" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="26.5" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="29.799999999999997" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="33.099999999999994" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="36.4" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="39.7" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="43" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+            <rect x="46.3" y="10" width="1.7" height="1.9" rx="0.4" fill="#f4ca8a" />
+        </g>
+        <g transform="translate(191 130)">
+            <rect x="-65" y="-56" width="137" height="136" rx="10" fill="#061449" opacity=".45" filter="url(#glow)"/>
+        </g>
+        <g transform="translate(191 130)">
+            <g transform="rotate(0 0 0)">
+                <rect x="-54.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-54.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-53.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-54" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-53.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-46.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-46.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-45.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-46" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-45.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-38.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-38.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-37.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-38" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-37.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-30.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-30.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-29.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-30" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-29.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-22.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-22.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-21.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-22" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-21.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-14.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-14.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-13.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-14" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-13.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-6.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-6.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-5.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-6" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-5.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="1.2000000000000002" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="1.7999999999999998" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="2.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="2" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="2.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="9.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="9.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="10.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="10" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="10.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="17.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="17.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="18.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="18" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="18.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="25.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="25.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="26.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="26" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="26.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="33.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="33.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="34.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="34" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="34.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="41.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="41.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="42.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="42" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="42.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="49.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="49.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="50.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="50" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="50.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+            </g>
+            <g transform="rotate(90 0 0)">
+                <rect x="-54.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-54.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-53.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-54" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-53.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-46.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-46.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-45.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-46" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-45.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-38.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-38.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-37.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-38" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-37.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-30.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-30.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-29.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-30" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-29.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-22.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-22.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-21.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-22" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-21.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-14.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-14.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-13.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-14" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-13.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-6.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-6.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-5.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-6" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-5.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="1.2000000000000002" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="1.7999999999999998" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="2.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="2" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="2.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="9.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="9.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="10.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="10" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="10.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="17.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="17.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="18.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="18" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="18.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="25.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="25.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="26.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="26" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="26.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="33.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="33.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="34.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="34" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="34.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="41.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="41.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="42.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="42" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="42.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="49.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="49.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="50.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="50" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="50.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+            </g>
+            <g transform="rotate(180 0 0)">
+                <rect x="-54.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-54.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-53.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-54" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-53.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-46.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-46.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-45.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-46" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-45.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-38.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-38.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-37.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-38" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-37.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-30.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-30.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-29.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-30" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-29.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-22.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-22.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-21.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-22" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-21.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-14.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-14.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-13.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-14" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-13.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-6.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-6.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-5.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-6" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-5.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="1.2000000000000002" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="1.7999999999999998" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="2.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="2" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="2.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="9.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="9.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="10.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="10" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="10.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="17.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="17.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="18.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="18" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="18.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="25.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="25.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="26.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="26" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="26.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="33.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="33.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="34.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="34" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="34.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="41.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="41.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="42.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="42" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="42.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="49.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="49.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="50.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="50" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="50.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+            </g>
+            <g transform="rotate(270 0 0)">
+                <rect x="-54.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-54.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-53.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-54" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-53.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-46.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-46.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-45.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-46" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-45.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-38.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-38.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-37.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-38" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-37.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-30.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-30.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-29.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-30" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-29.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-22.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-22.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-21.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-22" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-21.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-14.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-14.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-13.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-14" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-13.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="-6.8" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="-6.2" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="-5.6" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="-6" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="-5.6" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="1.2000000000000002" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="1.7999999999999998" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="2.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="2" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="2.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="9.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="9.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="10.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="10" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="10.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="17.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="17.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="18.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="18" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="18.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="25.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="25.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="26.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="26" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="26.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="33.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="33.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="34.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="34" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="34.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="41.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="41.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="42.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="42" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="42.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+                <rect x="49.2" y="-76" width="5.6" height="25" rx="1" fill="#0d2060" />
+                <rect x="49.8" y="-76" width="4.4" height="24" rx="0.9" fill="url(#solder)" />
+                <rect x="50.4" y="-75" width="3.2" height="6" rx="0.7" fill="#dfebff" />
+                <rect x="50" y="-68" width="4" height="9" rx="0.4" fill="#8498b8" />
+                <rect x="50.4" y="-68" width="3.2" height="3" rx="0.5" fill="#f0f4fa" />
+            </g>
+        </g>
+        <g transform="translate(191 130)">
+            <g transform="translate(0 0)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(0.745 -1.224)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(1.49 -2.448)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(2.235 -3.6719999999999997)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(2.98 -4.896)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(3.725 -6.12)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(4.47 -7.343999999999999)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(5.215 -8.568)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(5.96 -9.792)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(6.705 -11.016)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(7.45 -12.24)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#bevel)"/>
+            </g>
+            <g transform="translate(8.195 -13.464)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="url(#chipMetal)"/>
+            </g>
+            <g transform="translate(8.195 -13.464)">
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" fill="none" stroke="#75829a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="-50" cy="-50" r="3.2" fill="#040f28" />
+                <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" stroke="#b3ccff" stroke-width="0.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M-61 39H-52L-34 21V8H-21M27 -8H39L53 -22H61M30 2H61M35 13H43L55 25H61" stroke="#6991ce" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/>
+                <text x="0" y="40" font-size="10" font-family="Consolas, monospace" font-weight="bold" letter-spacing="2" fill="#a0b5d3" text-anchor="middle">EL32</text>
+                <rect x="-21" y="-42" width="4" height="3" rx="1" fill="#49617b" />
+                <rect x="-14" y="-42" width="4" height="3" rx="1" fill="#49617b" />
+                <rect x="-7" y="-42" width="4" height="3" rx="1" fill="#49617b" />
+                <rect x="0" y="-42" width="4" height="3" rx="1" fill="#49617b" />
+                <rect x="7" y="-42" width="4" height="3" rx="1" fill="#49617b" />
+                <rect x="14" y="-42" width="4" height="3" rx="1" fill="#49617b" />
+                <g id="coreActive">
+                    <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" stroke="#54bfff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sparkle)"/>
+                    <path d="M-55 -61H47L61 -47V55Q61 61 55 61H-55Q-61 61 -61 55V-55Q-61 -61 -55 -61Z" stroke="#73d1ff" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M-61 39H-52L-34 21V8H-21M27 -8H39L53 -22H61M30 2H61M35 13H43L55 25H61" stroke="#4eeeff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+                    <path d="M-61 39H-52L-34 21V8H-21M27 -8H39L53 -22H61M30 2H61M35 13H43L55 25H61" stroke="#81eaff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#sparkle)" opacity=".56"/>
+                    <rect x="-21" y="-42" width="4" height="3" rx="1" fill="#85faff" />
+                    <rect x="-14" y="-42" width="4" height="3" rx="1" fill="#85faff" />
+                    <rect x="-7" y="-42" width="4" height="3" rx="1" fill="#85faff" />
+                    <rect x="0" y="-42" width="4" height="3" rx="1" fill="#85faff" />
+                    <rect x="7" y="-42" width="4" height="3" rx="1" fill="#85faff" />
+                    <rect x="14" y="-42" width="4" height="3" rx="1" fill="#85faff" />
+                    <g filter="url(#glow)">
+                        <g transform="translate(0 -6) scale(.87)" >
+                            <path d="M-24 -20L-4 0 -24 20" fill="none" stroke="#56d9ff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M5 20H29" fill="none" stroke="#56d9ff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                    </g>
+                </g>
+                <g transform="translate(0 -6) scale(.87)" >
+                    <path d="M-24 -20L-4 0 -24 20" fill="none" stroke="#f5f9ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M5 20H29" fill="none" stroke="#f5f9ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+            </g>
+        </g>
+    </g>
+    <g id="callCPU" style="display:none" opacity=".7">
+        <path d="M176 74H103" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="267" cy="179" r="2.3" fill="#255eff" />
+    </g>
+    <g id="callLED" style="display:none" opacity=".7">
+        <path d="M516 97H599" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="432" cy="143" r="2.3" fill="#255eff" />
+    </g>
+    <g id="callInput" style="display:none" opacity=".7">
+        <path d="M132 346H46" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="190" cy="311" r="2.3" fill="#255eff" />
+    </g>
+</svg>

@@ -1,0 +1,71 @@
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+    <defs>
+        <linearGradient id="artTint0" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.5" stop-color="#94dfff"/>
+            <stop offset="1" stop-color="#6281bd"/>
+        </linearGradient>
+        <pattern id="dt0" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.15" fill="white" opacity=".23"/>
+        </pattern>
+    </defs>
+    <rect x="0" y="0" width="320" height="220" rx="0" fill="url(#dt0)" />
+    <g transform="translate(253 158)" >
+        <circle cx="0" cy="0" r="88" fill="none" stroke="white" opacity=".15" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="115" fill="none" stroke="white" opacity=".15" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="142" fill="none" stroke="white" opacity=".15" stroke-width="1.2"/>
+        <g transform="translate(0 0)" opacity=".83">
+            <g transform="matrix(.88 -.33 .49 .67 0 0)">
+                <g transform="rotate(0)">
+                    <rect x="-41" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-31.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-22" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-12.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-3" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="6.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="16" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="25.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="35" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                </g>
+                <g transform="rotate(90)">
+                    <rect x="-41" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-31.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-22" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-12.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-3" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="6.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="16" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="25.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="35" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                </g>
+                <g transform="rotate(180)">
+                    <rect x="-41" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-31.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-22" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-12.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-3" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="6.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="16" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="25.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="35" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                </g>
+                <g transform="rotate(270)">
+                    <rect x="-41" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-31.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-22" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-12.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="-3" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="6.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="16" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="25.5" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                    <rect x="35" y="-68" width="5.5" height="16" rx="1" fill="#e2faff" />
+                </g>
+                <rect x="-54" y="-52" width="108" height="110" rx="8" fill="#0b2158" />
+                <rect x="-52" y="-57" width="108" height="106" rx="8" fill="url(#artTint0)" stroke="white" stroke-width="1.5"/>
+                <rect x="-45" y="-50" width="94" height="92" rx="6" fill="#13265f" opacity=".64"/>
+                <circle cx="-37" cy="-41" r="3" fill="#e2faff" />
+                <path d="M-19 -24L0 -6 -19 12M7 13H27" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+            </g>
+        </g>
+    </g>
+</svg>
