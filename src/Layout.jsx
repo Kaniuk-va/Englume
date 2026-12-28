@@ -1,22 +1,38 @@
-import { useState } from 'react';
 import lightLogo from '../assets/images/logo-light.svg';
 import darkLogo from '../assets/images/logo-dark.svg';
 import icon from '../assets/images/favicon.svg';
+import { challenges } from './challenges/catalog';
 
-export function Header({ page }) {
-    const [dark, setDark] = useState(() => document.documentElement.dataset.theme === 'dark');
+function ChallengeTitle({ challenge }) {
+    const index = challenges.findIndex((item) => item.id === challenge.id);
+
+    return (
+        <div className="challenge-title">
+            <h1 id="workspace-title">{challenge.name}</h1>
+            {[-1, 1].map((step) => {
+                const target = challenges[index + step];
+                const label = step < 0 ? 'Previous challenge' : 'Next challenge';
+                return (
+                    <a
+                        key={step}
+                        href={target ? '#challenges/' + target.id : undefined}
+                        aria-disabled={!target}
+                        aria-label={label}
+                        title={target ? label + ' · ' + target.name : label}
+                    >
+                        <svg className="line" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d={step < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'} />
+                        </svg>
+                    </a>
+                );
+            })}
+        </div>
+    );
+}
+
+export function Header({ page, challenge, dark, toggleTheme }) {
     const label = dark ? 'Switch to light theme' : 'Switch to dark theme';
 
-    function toggleTheme() {
-        const next = dark ? 'light' : 'dark';
-        setDark(!dark);
-        document.documentElement.dataset.theme = next;
-        try {
-            localStorage.setItem('englume.theme', next);
-        } catch {
-            // Keep theme switching available when storage is disabled.
-        }
-    }
     return (
         <header className="top">
             <div className="bar shell">
@@ -36,11 +52,12 @@ export function Header({ page }) {
                         alt="Englume"
                     />
                 </a>
+                {challenge && <ChallengeTitle challenge={challenge} />}
                 <nav aria-label="Main">
                     <a
                         href="#challenges"
                         data-nav="challenges"
-                        aria-current={page === 'challenges' ? 'page' : undefined}
+                        aria-current={page === 'challenges' && !challenge ? 'page' : undefined}
                     >
                         Challenges
                     </a>

@@ -2,6 +2,8 @@ import { useState, useEffect, useLayoutEffect } from 'react';
 import { Header, Footer } from './Layout';
 import Home from './home/Home';
 import Challenges from './challenges/Challenges';
+import { challenges } from './challenges/catalog';
+import Workspace from './challenges/Workspace';
 import Tracks from './Tracks';
 
 const titles = {
@@ -18,7 +20,21 @@ function readRoute() {
 
 export default function App() {
     const [route, setRoute] = useState(readRoute);
+    const [dark, setDark] = useState(() => document.documentElement.dataset.theme === 'dark');
     const { page, slug } = route;
+    const challenge = page === 'challenges'
+        ? challenges.find((task) => String(task.id) === slug)
+        : null;
+
+    useEffect(() => {
+        const theme = dark ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+        try {
+            localStorage.setItem('englume.theme', theme);
+        } catch {
+            // Theme switching still works when storage is disabled.
+        }
+    }, [dark]);
 
     useEffect(() => {
         function navigate() {
@@ -29,12 +45,12 @@ export default function App() {
     }, []);
 
     useLayoutEffect(() => {
-        document.title = 'Englume · ' + titles[page];
+        document.title = 'Englume · ' + (challenge?.name ?? titles[page]);
         window.scrollTo(0, 0);
         if (page === 'tracks' && slug && window.matchMedia('(max-width:680px)').matches) {
             document.getElementById('course-' + slug)?.scrollIntoView({ block: 'center' });
         }
-    }, [route]);
+    }, [route, challenge]);
 
     function handleCurrentLink(event) {
         const link = event.target.closest('a[href^="#"]');
@@ -51,16 +67,19 @@ export default function App() {
     }
 
     return (
-        <div onClick={handleCurrentLink}>
-            <Header page={page} />
+        <div className={challenge ? 'workspace-page' : undefined} onClick={handleCurrentLink}>
+            <Header
+                page={page}
+                challenge={challenge}
+                dark={dark}
+                toggleTheme={() => setDark((value) => !value)}
+            />
             <Home active={page === 'home'} />
-            <Challenges active={page === 'challenges'} />
+            <Challenges active={page === 'challenges' && !challenge} />
+            {challenge && <Workspace key={challenge.id} challenge={challenge} dark={dark} />}
             {page === 'tracks' && <Tracks selected={slug} />}
-            {page === 'account' ? (
-                <main id="account" className="blank" aria-label="Account" />
-            ) : (
-                <Footer page={page} />
-            )}
+            {page === 'account' && <main id="account" className="blank" aria-label="Account" />}
+            {page !== 'account' && !challenge && <Footer page={page} />}
         </div>
     );
 }

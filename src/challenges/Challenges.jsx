@@ -17,7 +17,7 @@ const arrows = { 0: '↕', 1: '↑', '-1': '↓' };
 function ChallengeRow({ challenge, solved }) {
     const { id, name, topic, type, difficulty } = challenge;
     return (
-        <div className="task-line">
+        <a className="task-line" href={'#challenges/' + id}>
             <span
                 className={solved ? 'done-dot solved' : 'done-dot'}
                 role="img"
@@ -36,7 +36,7 @@ function ChallengeRow({ challenge, solved }) {
             <div className="subject">{topic}</div>
             <div className="job">{type}</div>
             <div className={'level l' + difficultyLevels.indexOf(difficulty)}>{difficulty}</div>
-        </div>
+        </a>
     );
 }
 

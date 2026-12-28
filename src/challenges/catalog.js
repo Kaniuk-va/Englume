@@ -9,4 +9,20 @@ export const challenges = [
         difficulty: 'Easy',
         tag: 'GPIO',
     },
+    {
+        id: 2,
+        name: 'LED Driver',
+        topic: 'Electronics',
+        type: 'Design',
+        difficulty: 'Easy',
+        tag: 'LED',
+    },
+    {
+        id: 3,
+        name: 'Smart Fan',
+        topic: 'Combined systems',
+        type: 'Design',
+        difficulty: 'Easy',
+        tag: 'PWM',
+    },
 ];
